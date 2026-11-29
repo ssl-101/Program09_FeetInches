@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program09_FeetInches/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program09_FeetInches/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program09_FeetInches.dir/src/main.cpp.o -c /Users/sihamlee/Documents/CSC222/Program09_FeetInches/src/main.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program09_FeetInches/src/main.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program09_FeetInches/build/CMakeFiles/Program09_FeetInches.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program09_FeetInches/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program09_FeetInches/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program09_FeetInches.dir/src/FeetInches.cpp.o -c /Users/sihamlee/Documents/CSC222/Program09_FeetInches/src/FeetInches.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program09_FeetInches/src/FeetInches.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program09_FeetInches/build/CMakeFiles/Program09_FeetInches.dir/src/FeetInches.cpp.o"
+}
+]
