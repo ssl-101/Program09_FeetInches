@@ -78,6 +78,10 @@ public:
 	// Friends
 	friend ostream& operator << (ostream&, const FeetInches&);
 	friend istream& operator >> (istream&, FeetInches&);
+
+	// added declorations 
+	FeetInches(const FeetInches& other);
+	double operator*(const FeetInches& right) const;
 };
 
 #endif
